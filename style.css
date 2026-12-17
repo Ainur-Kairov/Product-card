@@ -90,3 +90,13 @@ body {
   font-size: 20px;
   line-height: 1.2;
 }
+
+#change-color-button {
+    background-color: lightblue;
+    color: black;
+}
+
+#change-color-button.active {
+    background-color: orange;
+    color: white;
+}

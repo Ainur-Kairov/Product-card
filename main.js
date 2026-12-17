@@ -47,3 +47,21 @@ function outputConsoleLog(message) {
   alert(message)
   console.log(message)
 }
+
+
+// Вывод консоль лог "Выбери свой продукт"
+
+const title = document.querySelector('.catalog__title');
+
+title.addEventListener('mouseenter', function() {
+    console.log(title.textContent);
+});
+
+
+// Кнопка с меняющимися цветами
+
+const button = document.querySelector('#change-color-button');
+
+button.addEventListener('click', function() {
+    button.classList.toggle('active');
+});
